@@ -33,7 +33,8 @@ __NOTE__: You can toggle back and forth between different terminal windows with 
 ## Setting up an _improv_ experiment
 
 ### Setting up Microscope computer's connection
-It is good practice to set up the Microscope computer's image acquisition process before running _improv_. 
+It is good practice to set up the Microscope computer's image acquisition process before running _improv_. See below for running a ][pseudo-online experiment(#pseudo-online) which does not require a physical Microscope. 
+
 #### _Brucker2P_
 __Experiment Run__
 
@@ -69,6 +70,10 @@ __Experiment Run__
 4. (On the _improv_ PC) Set up an _improv_ experiment (see below [section](#setup-improv))
 5. To start imaging, click "Focus" button on Scanbox GUI
 6. To stop imaging, click "Abort" button on Scanbox GUI
+
+<a id="pseudo-online"></a>
+#### _Pseudo-Online Experiment_
+A pseudo-online experiment, is an offline experiment where we simulate an online run. We instantiate a "Microscope actor" that is just streaming data from a disc, so that the improv framework behaves in the same way as an online experiment. This simulated run is a great way to debug different actors and processes. To run a pseudo-online experiment, simply navigate to the `live_spots.yaml` file and uncomment the `Microscope` actor. You will also need to change the IP address of the `Acquirer` actor to the local host `127.0.0.1`. You can now proceed with the remaining steps to finish setting up and runn
 
 <a id="setup-improv"></a>
 ### Setting up _pandastim_ and _improv_
