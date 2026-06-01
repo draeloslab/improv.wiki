@@ -15,11 +15,10 @@ git clone git@github.com:project-improv/CaImAn.git
 git clone git@github.com:draeloslab/pandastim.git
 ```
 
-### For BayesOpt SSH:
+### For BayesOptim SSH:
 ```
-git clone git@github.com:draeloslab/BayesOpt.git
+git clone git@github.com:draeloslab/BayesOptim.git
 ```
-You'll need to be in the _improv_ branch for the BayesOpt repo. 
 
 ## Install Miniforge
 
@@ -164,12 +163,7 @@ If you're simply a pro at installing improv now but need a short little tutorial
 git clone git@github.com:draeloslab/improv.git
 git clone git@github.com:project-improv/CaImAn.git
 git clone git@github.com:draeloslab/pandastim.git
-git clone git@github.com:draeloslab/BayesOpt.git
-```
-
-For the BayesOpt repo, make sure that you are in the _improv_ branch.
-```
-git checkout improv
+git clone git@github.com:draeloslab/BayesOptim.git
 ```
 
 <a id="creating-env"></a>
